@@ -1,0 +1,14 @@
+name: push-workflow
+on: 
+    push: 
+        branches:
+        - main
+jobs: 
+    job1:
+        runs-on: ubuntu-latest
+        steps: 
+            - name: run on push
+              run: echo "run on push"
+            - name: print goodbye
+              run: |
+                echo "saying goodbye after run"
